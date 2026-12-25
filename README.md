@@ -249,6 +249,8 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [MV-CLAM: Multi-View Molecular Interpretation with Cross-Modal Projection via Language Model](https://aclanthology.org/2025.findings-emnlp.1174/) | Findings of EMNLP 2025 | Nov 2025 | - |
 | [MarkushGlyph and OCSRGlyph: Improved Chemical Structure Recognition](https://arxiv.org/abs/2607.28532) | arXiv | Jul 30, 2026 | [code](https://github.com/EdisonScientific/glyph) |
 | [MolEmb: Multimodal Large Language Models Can Be Strong Molecular Embedding Models](https://arxiv.org/abs/2608.23646) | arXiv | Aug 24, 2026 | - |
+| [ChemExplain: A Multimodal Benchmark for Explanatory Chemical Reasoning](https://arxiv.org/abs/2610.17183) | arXiv | Oct 12, 2026 | - |
+| [RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature](https://arxiv.org/abs/2610.32221) | arXiv | Oct 23, 2026 | - |
 | [SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.14655) | arXiv | Dec 9, 2026 | - |
 
 
@@ -360,6 +362,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 ### 4.2 MLLMs-Related Work
 | Title | Venue | Date | Code |
 |:--------|:--------:|:--------:|:--------:|
+| [Physics as the Label for Measuring and Correcting Materials Reasoning in Multimodal Models](https://arxiv.org/abs/2609.12181) | arXiv | Sep 10, 2026 | - |
 | [Multi-modal conditional diffusion model using signed distance functions for metal-organic frameworks generation](https://www.nature.com/articles/s41467-024-55390-9) | Nature Communications | Jul 5, 2024 | [code](https://github.com/parkjunkil/MOFFUSION) |
 | [GenMS: Generative Hierarchical Materials Search](https://arxiv.org/abs/2409.06762) | NeurIPS 2024 | Sep 10, 2024 | - |
 | [Probing the Limitations of Multimodal Language Models for Chemistry and Materials Research (MaCBench)](https://www.nature.com/articles/s43588-025-00836-3) | Nature Computational Science | Aug 11, 2025 | [code](https://github.com/lamalab-org/mac-bench) |
@@ -449,6 +452,8 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [EdiTikZ: Scientific Figure Editing from Revision Trajectories](https://arxiv.org/abs/2609.01409) | arXiv | Sep 1, 2026 | - |
 | [Vision-Language Agents for Active Perception in Optics Laboratories](https://arxiv.org/abs/2609.32918) | arXiv | Sep 26, 2026 | - |
 | [Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?](https://arxiv.org/abs/2612.11521) | arXiv | Dec 7, 2026 | [project](https://cosmos-sci.github.io/) |
+| [Benchmarking Vision-Language Models on Synapse and Neuron Proofreading in Connectomics](https://arxiv.org/abs/2609.36492) | arXiv | Sep 29, 2026 | - |
+| [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](https://arxiv.org/abs/2612.16979) | arXiv | Dec 10, 2026 | - |
 
 ---
 
