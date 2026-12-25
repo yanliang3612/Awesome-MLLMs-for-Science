@@ -465,6 +465,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing](https://arxiv.org/abs/2609.14523) | arXiv | Sep 13, 2026 | - |
 | [SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence](https://arxiv.org/abs/2611.36784) | arXiv | Nov 27, 2026 | - |
 | [Evaluating and Improving Concept Prediction Models for Histopathological Discovery](https://arxiv.org/abs/2612.02224) | arXiv | Dec 1, 2026 | - |
+| [Rethinking Domain Specialization for Open-Ended Scientific Reasoning in Astronomy Language Models](https://arxiv.org/abs/2609.17644) | arXiv | Sep 15, 2026 | - |
+| [WILSON: A Pathology Foundation Model Framework for Patient-Level Analysis and Diagnostic Text Generation](https://arxiv.org/abs/2609.25123) | arXiv | Sep 20, 2026 | - |
+| [How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning](https://arxiv.org/abs/2611.05559) | arXiv | Nov 3, 2026 | - |
+| [RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing](https://arxiv.org/abs/2611.16413) | arXiv | Nov 12, 2026 | - |
+| [Towards True Multispectral Vision-Language Models for Earth Observation](https://arxiv.org/abs/2611.40970) | arXiv | Nov 30, 2026 | - |
 
 ---
 
