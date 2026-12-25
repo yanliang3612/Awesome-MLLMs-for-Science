@@ -255,6 +255,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Can Language Models Build Molecules in Three Dimensions? (MolDraft)](https://arxiv.org/abs/2611.25041) | arXiv | Nov 18, 2026 | - |
 | [Real Data Closes Synthetic-to-Real Gap in Optical Chemical Structure Recognition](https://arxiv.org/abs/2608.09100) | arXiv | Aug 10, 2026 | - |
 | [LVRE: A Local Visual Reasoning and Editing Agent for Optical Chemical Structure Recognition](https://arxiv.org/abs/2611.18717) | arXiv | Nov 8, 2026 | - |
+| [ChemRad-OCSR: A Vision-Language Foundation Model Approach for Radiochemical Structure Recognition](https://arxiv.org/abs/2612.36798) | arXiv | Dec 22, 2026 | - |
 
 
 
@@ -490,6 +491,10 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [PathLang: A Language-Centered Benchmark for Vision-Language Models in Computational Pathology](https://arxiv.org/abs/2610.11329) | arXiv | Oct 8, 2026 | - |
 | [Benchmark Accuracy Conceals Visual and Textual Vulnerabilities in Vision-Language Models for Pathology](https://arxiv.org/abs/2612.36374) | arXiv | Dec 22, 2026 | - |
 | [LabOPBench: A Multimodal Benchmark for Evidence-Grounded Laboratory Decision Making](https://arxiv.org/abs/2610.19780) | arXiv | Oct 14, 2026 | - |
+| [MarineEVT: Advancing Event-Centric Marine Video Understanding via Visual Tool Reasoning](https://arxiv.org/abs/2607.24064) | arXiv | Jul 27, 2026 | - |
+| [Generalist VLMs Are (Almost) Natural Earth Observers](https://arxiv.org/abs/2612.06651) | arXiv | Dec 4, 2026 | - |
+| [OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks](https://arxiv.org/abs/2612.16976) | arXiv | Dec 10, 2026 | - |
+| [Agentic Visual Retrieval-Augmented Generation for Evidence-Grounded Land-Use Characterization](https://arxiv.org/abs/2612.24630) | arXiv | Dec 15, 2026 | - |
 
 ---
 
