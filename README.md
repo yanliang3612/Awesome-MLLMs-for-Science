@@ -511,6 +511,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [CamAgent: An LLM-Agent Framework for Multi-Species Camera-Trap Workflows](https://arxiv.org/abs/2609.39112) | arXiv | Sep 30, 2026 | - |
 | [Integrating Simulation and Chain-of-Thought Reasoning in Multimodal-Language Models for Physical Reasoning](https://arxiv.org/abs/2610.19441) | arXiv | Oct 14, 2026 | - |
 | [Agentic Proofreading for Live-Cell Microscopy Tracking](https://arxiv.org/abs/2612.30657) | arXiv | Dec 18, 2026 | - |
+| [Science Edge Evaluation: SEE the Missing Step Toward Real Scientific Discovery](https://arxiv.org/abs/2608.06931) | arXiv | Aug 7, 2026 | - |
+| [ChartRevive: Reconstructing Data Visualizations from Chart Images Using MLLM](https://arxiv.org/abs/2609.27146) | arXiv | Sep 22, 2026 | - |
+| [Advancing Wildlife Conservation through Multimodal Animal Re-Identification with Environmental Metadata](https://arxiv.org/abs/2609.34094) | arXiv | Sep 28, 2026 | - |
+| [OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software](https://arxiv.org/abs/2609.39903) | arXiv | Sep 30, 2026 | - |
+| [matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data](https://arxiv.org/abs/2612.08586) | arXiv | Dec 5, 2026 | - |
 
 ---
 
