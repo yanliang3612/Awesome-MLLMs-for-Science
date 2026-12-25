@@ -536,6 +536,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [SCI-AGENT-EXAM: Benchmarking Agents on Scientific Research Tasks](https://arxiv.org/abs/2610.32441) | arXiv | Oct 23, 2026 | - |
 | [ScienceVision: Can AI Observe and Reason Like a Scientist?](https://arxiv.org/abs/2611.04087) | arXiv | Nov 2, 2026 | - |
 | [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462) | arXiv | Dec 14, 2026 | - |
+| [LongChart VQA: A Comprehensive Benchmark for MLLMs with Complex Multi-Chart Reasoning](https://arxiv.org/abs/2608.01328) | arXiv | Aug 2, 2026 | - |
+| [Accuracy Overstates Evidence Grounding and Abstention Reliability in Mammography Vision-Language Models](https://doi.org/10.64898/2026.09.10.26361944) | medRxiv | Sep 11, 2026 | - |
+| [Seeing Is Not Measuring: Tool-Augmented Metric Spatial Reasoning for Vision-Language Models](https://arxiv.org/abs/2609.29073) | arXiv | Sep 24, 2026 | - |
+| [RadMultiBench: A Reproducible Dual-Task Benchmark Exposing the Limits of Pre-Trained Vision-Language Models Across Thoracic and Breast Imaging](https://doi.org/10.64898/2026.11.04.764428) | bioRxiv | Nov 6, 2026 | - |
+| [ETV-bench: A Controlled Benchmark for Visual-Encoding Verification in Charts](https://arxiv.org/abs/2612.08144) | arXiv | Dec 1, 2026 | - |
 
 ---
 
