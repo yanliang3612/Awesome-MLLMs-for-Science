@@ -256,6 +256,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Can Language Models Build Molecules in Three Dimensions? (MolDraft)](https://arxiv.org/abs/2611.25041) | arXiv | Nov 18, 2026 | - |
 | [Real Data Closes Synthetic-to-Real Gap in Optical Chemical Structure Recognition](https://arxiv.org/abs/2608.09100) | arXiv | Aug 10, 2026 | - |
 | [LVRE: A Local Visual Reasoning and Editing Agent for Optical Chemical Structure Recognition](https://arxiv.org/abs/2611.18717) | arXiv | Nov 8, 2026 | - |
+| [TSBench: A Physics-Grounded Benchmark for Evaluating LLM Understanding of Chemical Reaction Mechanisms](https://arxiv.org/abs/2609.08503) | arXiv | Sep 8, 2026 | - |
 | [ChemRad-OCSR: A Vision-Language Foundation Model Approach for Radiochemical Structure Recognition](https://arxiv.org/abs/2612.36798) | arXiv | Dec 22, 2026 | - |
 
 
@@ -372,6 +373,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 |:--------|:--------:|:--------:|:--------:|
 | [Physics as the Label for Measuring and Correcting Materials Reasoning in Multimodal Models](https://arxiv.org/abs/2609.12181) | arXiv | Sep 10, 2026 | - |
 | [MatVerse: A Foundation Model for Materials Science](https://arxiv.org/abs/2611.25651) | arXiv | Nov 19, 2026 | - |
+| [Hypothesis-Driven Autonomous Materials Synthesis with Multimodal LLM Agents](https://arxiv.org/abs/2609.18598) | arXiv | Sep 16, 2026 | - |
 | [Multi-modal conditional diffusion model using signed distance functions for metal-organic frameworks generation](https://www.nature.com/articles/s41467-024-55390-9) | Nature Communications | Jul 5, 2024 | [code](https://github.com/parkjunkil/MOFFUSION) |
 | [GenMS: Generative Hierarchical Materials Search](https://arxiv.org/abs/2409.06762) | NeurIPS 2024 | Sep 10, 2024 | - |
 | [Probing the Limitations of Multimodal Language Models for Chemistry and Materials Research (MaCBench)](https://www.nature.com/articles/s43588-025-00836-3) | Nature Computational Science | Aug 11, 2025 | [code](https://github.com/lamalab-org/mac-bench) |
@@ -501,6 +503,9 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [From Pixels to Hierarchical Sequences: Quadtree Mask Encoding for Vision-Language Binary Change Detection](https://arxiv.org/abs/2609.09876) | arXiv | Sep 9, 2026 | - |
 | [CaseScope: A Multi-Field Benchmark for Case-Level Pathology Diagnosis with Multimodal LLMs](https://arxiv.org/abs/2611.15325) | arXiv | Nov 11, 2026 | - |
 | [SciFig2Data: A Workflow for Recovering Structured Data from Scientific Figures](https://arxiv.org/abs/2611.31787) | arXiv | Nov 24, 2026 | - |
+| [OmniPhys: A Unified Multimodal Benchmark for Physics Understanding and Generation from Chinese Educational Corpora](https://arxiv.org/abs/2608.25398) | arXiv | Aug 26, 2026 | - |
+| [PhysFieldBench: Can Multimodal Models Understand Physical Fields?](https://arxiv.org/abs/2609.34072) | arXiv | Sep 28, 2026 | - |
+| [InSitu-Bench: Benchmarking MLLMs for In-Situ Scientific Process Understanding](https://arxiv.org/abs/2612.08676) | arXiv | Dec 5, 2026 | - |
 
 ---
 
