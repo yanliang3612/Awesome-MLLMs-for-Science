@@ -55,7 +55,7 @@ Last updated: 2026-12-24
 
 ## News & Updates
 
-- **2026-12-24:** Added 50 scientific MLLM and VLM papers from the July 24–December 24 preprint search, covering models, benchmarks, and research workflows.
+- **2026-12-24:** Added 100 papers from the July 24–December 24 preprint search, covering scientific multimodal models, benchmarks, and research workflows.
 - **2026-12-24:** Added five more preprints on multimodal scientific reasoning, laboratory agents, and scientific figures.
 - **2026-12-24:** Added nine papers on scientific MLLMs, applications, and benchmarks from the July 24–December 24 preprint scan.
 - **2026-08-24:** Added five recent MLLM/VLM and scientific-agent papers from the August 18–24 weekly scan.
@@ -257,6 +257,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Real Data Closes Synthetic-to-Real Gap in Optical Chemical Structure Recognition](https://arxiv.org/abs/2608.09100) | arXiv | Aug 10, 2026 | - |
 | [LVRE: A Local Visual Reasoning and Editing Agent for Optical Chemical Structure Recognition](https://arxiv.org/abs/2611.18717) | arXiv | Nov 8, 2026 | - |
 | [TSBench: A Physics-Grounded Benchmark for Evaluating LLM Understanding of Chemical Reaction Mechanisms](https://arxiv.org/abs/2609.08503) | arXiv | Sep 8, 2026 | - |
+| [Stress-testing Large Language Model Agents in a Robotic Chemistry Laboratory](https://arxiv.org/abs/2607.23045) | arXiv | Jul 25, 2026 | - |
 | [RxnMiner: A Multimodal Agent for Structured Reaction Data Extraction from Chemistry Figures](https://arxiv.org/abs/2611.02826) | arXiv | Nov 2, 2026 | - |
 | [ChemRad-OCSR: A Vision-Language Foundation Model Approach for Radiochemical Structure Recognition](https://arxiv.org/abs/2612.36798) | arXiv | Dec 22, 2026 | - |
 
@@ -374,6 +375,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 |:--------|:--------:|:--------:|:--------:|
 | [Physics as the Label for Measuring and Correcting Materials Reasoning in Multimodal Models](https://arxiv.org/abs/2609.12181) | arXiv | Sep 10, 2026 | - |
 | [MatVerse: A Foundation Model for Materials Science](https://arxiv.org/abs/2611.25651) | arXiv | Nov 19, 2026 | - |
+| [A Site-Resolved Representation for Language-Model Reasoning on Large Crystals](https://arxiv.org/abs/2612.30272) | arXiv | Dec 18, 2026 | - |
 | [Hypothesis-Driven Autonomous Materials Synthesis with Multimodal LLM Agents](https://arxiv.org/abs/2609.18598) | arXiv | Sep 16, 2026 | - |
 | [Multi-modal conditional diffusion model using signed distance functions for metal-organic frameworks generation](https://www.nature.com/articles/s41467-024-55390-9) | Nature Communications | Jul 5, 2024 | [code](https://github.com/parkjunkil/MOFFUSION) |
 | [GenMS: Generative Hierarchical Materials Search](https://arxiv.org/abs/2409.06762) | NeurIPS 2024 | Sep 10, 2024 | - |
@@ -546,6 +548,9 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval](https://arxiv.org/abs/2611.41201) | arXiv | Nov 30, 2026 | - |
 | [LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818) | arXiv | Dec 19, 2026 | - |
 | [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/abs/2612.36568) | arXiv | Dec 22, 2026 | - |
+| [CARE-MVLM: Counterfactual Abstention and Region-Grounded Evidence in Mammography Vision-Language Models](https://doi.org/10.64898/2026.09.23.26363835) | medRxiv | Sep 26, 2026 | - |
+| [RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models](https://arxiv.org/abs/2612.08560) | arXiv | Dec 5, 2026 | - |
+| [DeepVisualMath: Comprehensive Evaluation of Visual Mathematical Reasoning in Large Multimodal Models](https://arxiv.org/abs/2612.33417) | arXiv | Dec 20, 2026 | - |
 
 ---
 
