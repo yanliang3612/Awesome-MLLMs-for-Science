@@ -318,6 +318,8 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [ProTeX: Structure-In-Context Reasoning and Editing of Proteins with Large Language Models](https://arxiv.org/abs/2503.08179) | arXiv | Mar 11, 2025 | - |
 | [Understanding Protein Function with a Multimodal Retrieval-Augmented Foundation Model (PoET-2)](https://openreview.net/forum?id=fKerD2AQai) | NeurIPS 2025 | Sep 18, 2025 | [code](https://github.com/OpenProteinAI/PoET-2) |
 | [A Trimodal Protein Language Model Enables Advanced Protein Searches (ProTrek)](https://www.nature.com/articles/s41587-025-02836-0) | Nature Biotechnology | Oct 2, 2025 | [code](https://github.com/westlake-repl/ProTrek) |
+| [Unlocking Multimodal Protein Language Models at Inference Time](https://arxiv.org/abs/2608.25855) | EMNLP 2026 | Aug 26, 2026 | - |
+
 #### 3.2.3 Protein Interactions and Specialized Applications
 |  Title  |   Venue  |   Date   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
@@ -454,6 +456,10 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?](https://arxiv.org/abs/2612.11521) | arXiv | Dec 7, 2026 | [project](https://cosmos-sci.github.io/) |
 | [Benchmarking Vision-Language Models on Synapse and Neuron Proofreading in Connectomics](https://arxiv.org/abs/2609.36492) | arXiv | Sep 29, 2026 | - |
 | [FigArchitect: Multimodal Agent Policies for Native Editable Scientific Figure Generation](https://arxiv.org/abs/2612.16979) | arXiv | Dec 10, 2026 | - |
+| [SciFigAlign: Scoring Scientific Figures by Fine-tuned Alignment of Visuals with Manuscript Evidence](https://arxiv.org/abs/2607.27066) | arXiv | Jul 29, 2026 | - |
+| [LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning](https://arxiv.org/abs/2608.13344) | arXiv | Aug 13, 2026 | - |
+| [From Terminology to Diagrams: Visual-Instruction Generation for Scientific Diagram Understanding](https://arxiv.org/abs/2609.00948) | arXiv | Sep 1, 2026 | - |
+| [HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning](https://arxiv.org/abs/2612.24001) | arXiv | Dec 15, 2026 | - |
 
 ---
 
