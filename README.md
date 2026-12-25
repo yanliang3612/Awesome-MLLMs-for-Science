@@ -47,7 +47,7 @@
   </tr>
 </table>
 
-Last updated: 2026-08-24
+Last updated: 2026-12-24
 
 <br>
 
@@ -55,6 +55,7 @@ Last updated: 2026-08-24
 
 ## News & Updates
 
+- **2026-12-24:** Added nine papers on scientific MLLMs, applications, and benchmarks from the July 24–December 24 preprint scan.
 - **2026-08-24:** Added five recent MLLM/VLM and scientific-agent papers from the August 18–24 weekly scan.
 - **2026-08-03:** Added four recent MLLM-for-science papers from the July 28–August 3 weekly scan.
 - **2026-07-24:** Cleaned up the README layout and navigation.
@@ -246,6 +247,8 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Chem3DLLM: 3D Multimodal Large Language Models for Chemistry](https://arxiv.org/abs/2508.10696) | arXiv | Aug 14, 2025 | - |
 | [MV-CLAM: Multi-View Molecular Interpretation with Cross-Modal Projection via Language Model](https://aclanthology.org/2025.findings-emnlp.1174/) | Findings of EMNLP 2025 | Nov 2025 | - |
 | [MarkushGlyph and OCSRGlyph: Improved Chemical Structure Recognition](https://arxiv.org/abs/2607.28532) | arXiv | Jul 30, 2026 | [code](https://github.com/EdisonScientific/glyph) |
+| [MolEmb: Multimodal Large Language Models Can Be Strong Molecular Embedding Models](https://arxiv.org/abs/2608.23646) | arXiv | Aug 24, 2026 | - |
+| [SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.14655) | arXiv | Dec 9, 2026 | - |
 
 
 
@@ -412,6 +415,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Multi-modal Single-Cell Foundation Models via Dynamic Token Adaptation](https://arxiv.org/abs/2504.13049) | Single-cell / DNA–RNA | arXiv | Apr 17, 2025 | - |
 | [BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model](https://arxiv.org/abs/2505.23579) | Genomic Reasoning | NeurIPS 2025 | May 29, 2025 | [code](https://github.com/bowang-lab/BioReason) |
 | [Multimodal Learning Enables Chat-based Exploration of Single-cell Data (CellWhisperer)](https://www.nature.com/articles/s41587-025-02857-9) | Single-cell / Cell–Text | Nature Biotechnology | Nov 11, 2025 | [code](https://github.com/epigen/CellWhisperer) |
+| [VINTER: A Generative Vision–Language Model for Annotating and Interrogating Spatial Tissues](https://doi.org/10.64898/2026.10.01.752251) | Spatial transcriptomics / Histology–Gene Expression | bioRxiv | Oct 2026 | - |
 
 ---
 
@@ -433,6 +437,12 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [XRF-to-Optical Field-of-View Localization with Vision Language Models](https://arxiv.org/abs/2608.18309) | arXiv | Aug 18, 2026 | - |
 | [Teach a Molmo2Fish: Towards Interactive Fish Tracking with Natural Language Guidance](https://arxiv.org/abs/2608.18602) | ECCV 2026 CV4Ecology Workshop | Aug 19, 2026 | [code](https://github.com/tidalove/molmo2fish) |
 | [VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences](https://arxiv.org/abs/2608.21357) | arXiv | Aug 21, 2026 | [dataset](https://huggingface.co/datasets/elainelau-hs/VIALS) |
+| [SciFigQual-Bench: Scientific Figure Quality Assessment with Manuscript-Linked Context](https://arxiv.org/abs/2607.27084) | arXiv | Jul 29, 2026 | - |
+| [How Do VLMs Behave When Blind or Misled? Behavioral Evaluation of VLMs on Scientific Figures](https://arxiv.org/abs/2608.13267) | arXiv | Aug 13, 2026 | - |
+| [Code as Representation: A Compilable Parsing Paradigm for Academic Documents](https://arxiv.org/abs/2608.17550) | arXiv | Aug 18, 2026 | [code](https://github.com/AriKing11/CADP-Bench) |
+| [Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents](https://arxiv.org/abs/2609.11243) | arXiv | Sep 10, 2026 | - |
+| [SciFigBench: A Benchmark for Scientific Method Figure Understanding](https://arxiv.org/abs/2610.27087) | arXiv | Oct 19, 2026 | - |
+| [RoSci: Exploring Robustness in Science VLMs](https://arxiv.org/abs/2611.27750) | arXiv | Nov 20, 2026 | - |
 
 ---
 
