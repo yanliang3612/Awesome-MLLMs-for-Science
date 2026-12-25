@@ -257,6 +257,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Real Data Closes Synthetic-to-Real Gap in Optical Chemical Structure Recognition](https://arxiv.org/abs/2608.09100) | arXiv | Aug 10, 2026 | - |
 | [LVRE: A Local Visual Reasoning and Editing Agent for Optical Chemical Structure Recognition](https://arxiv.org/abs/2611.18717) | arXiv | Nov 8, 2026 | - |
 | [TSBench: A Physics-Grounded Benchmark for Evaluating LLM Understanding of Chemical Reaction Mechanisms](https://arxiv.org/abs/2609.08503) | arXiv | Sep 8, 2026 | - |
+| [RxnMiner: A Multimodal Agent for Structured Reaction Data Extraction from Chemistry Figures](https://arxiv.org/abs/2611.02826) | arXiv | Nov 2, 2026 | - |
 | [ChemRad-OCSR: A Vision-Language Foundation Model Approach for Radiochemical Structure Recognition](https://arxiv.org/abs/2612.36798) | arXiv | Dec 22, 2026 | - |
 
 
@@ -516,6 +517,10 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Advancing Wildlife Conservation through Multimodal Animal Re-Identification with Environmental Metadata](https://arxiv.org/abs/2609.34094) | arXiv | Sep 28, 2026 | - |
 | [OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software](https://arxiv.org/abs/2609.39903) | arXiv | Sep 30, 2026 | - |
 | [matplotgym: A Benchmark for Reproducing Published Scientific Figures from Their Underlying Data](https://arxiv.org/abs/2612.08586) | arXiv | Dec 5, 2026 | - |
+| [SciMIF: Understanding Multimodal Instruction Following in Scientific Domains](https://arxiv.org/abs/2608.25973) | arXiv | Aug 26, 2026 | - |
+| [Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning](https://arxiv.org/abs/2609.00658) | arXiv | Sep 1, 2026 | - |
+| [BioEVAL: A Global, Multi-Institutional Benchmark of Large Language and Multimodal Models for Bioengineering](https://arxiv.org/abs/2609.30489) | arXiv | Sep 24, 2026 | - |
+| [Improving VLMs on Scientific Chart Analysis via Autonomous Evolution](https://arxiv.org/abs/2610.35077) | arXiv | Oct 26, 2026 | - |
 
 ---
 
