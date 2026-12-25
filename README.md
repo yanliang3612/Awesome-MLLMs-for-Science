@@ -531,6 +531,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [SciDocBench: A Workflow-Centered Benchmark and Data Pipeline for Scientific Document Understanding](https://arxiv.org/abs/2609.05141) | arXiv | Sep 4, 2026 | - |
 | [DR Pixel: Page-Native Deep Research with Vision-Language Models](https://arxiv.org/abs/2611.03097) | arXiv | Nov 2, 2026 | - |
 | [Small First, Large on Demand: Real-Time Formula Recognition with a Multimodal LLM Cascade](https://arxiv.org/abs/2612.32425) | arXiv | Dec 14, 2026 | - |
+| [Geo-Embed: Towards Unified Multimodal Embeddings for Urban Understanding](https://arxiv.org/abs/2608.03826) | arXiv | Aug 4, 2026 | - |
+| [Multimodal LLMs Outperform Pathology Foundation Models in Cross-Domain Histological Similarity](https://arxiv.org/abs/2609.32876) | arXiv | Sep 26, 2026 | - |
+| [SCI-AGENT-EXAM: Benchmarking Agents on Scientific Research Tasks](https://arxiv.org/abs/2610.32441) | arXiv | Oct 23, 2026 | - |
+| [ScienceVision: Can AI Observe and Reason Like a Scientist?](https://arxiv.org/abs/2611.04087) | arXiv | Nov 2, 2026 | - |
+| [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462) | arXiv | Dec 14, 2026 | - |
 
 ---
 
