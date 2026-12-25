@@ -253,6 +253,8 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature](https://arxiv.org/abs/2610.32221) | arXiv | Oct 23, 2026 | - |
 | [SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.14655) | arXiv | Dec 9, 2026 | - |
 | [Can Language Models Build Molecules in Three Dimensions? (MolDraft)](https://arxiv.org/abs/2611.25041) | arXiv | Nov 18, 2026 | - |
+| [Real Data Closes Synthetic-to-Real Gap in Optical Chemical Structure Recognition](https://arxiv.org/abs/2608.09100) | arXiv | Aug 10, 2026 | - |
+| [LVRE: A Local Visual Reasoning and Editing Agent for Optical Chemical Structure Recognition](https://arxiv.org/abs/2611.18717) | arXiv | Nov 8, 2026 | - |
 
 
 
@@ -320,6 +322,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Understanding Protein Function with a Multimodal Retrieval-Augmented Foundation Model (PoET-2)](https://openreview.net/forum?id=fKerD2AQai) | NeurIPS 2025 | Sep 18, 2025 | [code](https://github.com/OpenProteinAI/PoET-2) |
 | [A Trimodal Protein Language Model Enables Advanced Protein Searches (ProTrek)](https://www.nature.com/articles/s41587-025-02836-0) | Nature Biotechnology | Oct 2, 2025 | [code](https://github.com/westlake-repl/ProTrek) |
 | [Unlocking Multimodal Protein Language Models at Inference Time](https://arxiv.org/abs/2608.25855) | EMNLP 2026 | Aug 26, 2026 | - |
+| [Trion-1: Unifying Language, Protein Sequence, and Structure with Diffusion Language Models](https://arxiv.org/abs/2610.31215) | arXiv | Oct 22, 2026 | - |
 
 #### 3.2.3 Protein Interactions and Specialized Applications
 |  Title  |   Venue  |   Date   |   Code   |
@@ -366,6 +369,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | Title | Venue | Date | Code |
 |:--------|:--------:|:--------:|:--------:|
 | [Physics as the Label for Measuring and Correcting Materials Reasoning in Multimodal Models](https://arxiv.org/abs/2609.12181) | arXiv | Sep 10, 2026 | - |
+| [MatVerse: A Foundation Model for Materials Science](https://arxiv.org/abs/2611.25651) | arXiv | Nov 19, 2026 | - |
 | [Multi-modal conditional diffusion model using signed distance functions for metal-organic frameworks generation](https://www.nature.com/articles/s41467-024-55390-9) | Nature Communications | Jul 5, 2024 | [code](https://github.com/parkjunkil/MOFFUSION) |
 | [GenMS: Generative Hierarchical Materials Search](https://arxiv.org/abs/2409.06762) | NeurIPS 2024 | Sep 10, 2024 | - |
 | [Probing the Limitations of Multimodal Language Models for Chemistry and Materials Research (MaCBench)](https://www.nature.com/articles/s43588-025-00836-3) | Nature Computational Science | Aug 11, 2025 | [code](https://github.com/lamalab-org/mac-bench) |
@@ -485,6 +489,7 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Decoding the Disaster: Multi-Task Geospatial Reasoning with Vision-Language Models and Crowdsourced Imagery for Disaster Mapping](https://arxiv.org/abs/2610.00302) | arXiv | Sep 28, 2026 | - |
 | [PathLang: A Language-Centered Benchmark for Vision-Language Models in Computational Pathology](https://arxiv.org/abs/2610.11329) | arXiv | Oct 8, 2026 | - |
 | [Benchmark Accuracy Conceals Visual and Textual Vulnerabilities in Vision-Language Models for Pathology](https://arxiv.org/abs/2612.36374) | arXiv | Dec 22, 2026 | - |
+| [LabOPBench: A Multimodal Benchmark for Evidence-Grounded Laboratory Decision Making](https://arxiv.org/abs/2610.19780) | arXiv | Oct 14, 2026 | - |
 
 ---
 
