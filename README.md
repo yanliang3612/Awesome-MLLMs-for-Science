@@ -252,6 +252,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [ChemExplain: A Multimodal Benchmark for Explanatory Chemical Reasoning](https://arxiv.org/abs/2610.17183) | arXiv | Oct 12, 2026 | - |
 | [RxnExBench: Benchmarking Vision-Language Models for Structured Chemical Reaction Extraction from Scientific Literature](https://arxiv.org/abs/2610.32221) | arXiv | Oct 23, 2026 | - |
 | [SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.14655) | arXiv | Dec 9, 2026 | - |
+| [Can Language Models Build Molecules in Three Dimensions? (MolDraft)](https://arxiv.org/abs/2611.25041) | arXiv | Nov 18, 2026 | - |
 
 
 
@@ -460,6 +461,10 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [LongEarth-R1: Benchmarking and Aligning Vision-Language Models for Long-Horizon Earth Observation Reasoning](https://arxiv.org/abs/2608.13344) | arXiv | Aug 13, 2026 | - |
 | [From Terminology to Diagrams: Visual-Instruction Generation for Scientific Diagram Understanding](https://arxiv.org/abs/2609.00948) | arXiv | Sep 1, 2026 | - |
 | [HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning](https://arxiv.org/abs/2612.24001) | arXiv | Dec 15, 2026 | - |
+| [RSVideo: Are Your Vision-Language Models Ready for Remote Sensing Videos?](https://arxiv.org/abs/2608.02039) | arXiv | Aug 3, 2026 | - |
+| [Selective Tool Use for Agentic Change Visual Question Answering in Remote Sensing](https://arxiv.org/abs/2609.14523) | arXiv | Sep 13, 2026 | - |
+| [SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence](https://arxiv.org/abs/2611.36784) | arXiv | Nov 27, 2026 | - |
+| [Evaluating and Improving Concept Prediction Models for Histopathological Discovery](https://arxiv.org/abs/2612.02224) | arXiv | Dec 1, 2026 | - |
 
 ---
 
