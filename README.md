@@ -432,6 +432,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [BioReason: Incentivizing Multimodal Biological Reasoning within a DNA-LLM Model](https://arxiv.org/abs/2505.23579) | Genomic Reasoning | NeurIPS 2025 | May 29, 2025 | [code](https://github.com/bowang-lab/BioReason) |
 | [Multimodal Learning Enables Chat-based Exploration of Single-cell Data (CellWhisperer)](https://www.nature.com/articles/s41587-025-02857-9) | Single-cell / Cell–Text | Nature Biotechnology | Nov 11, 2025 | [code](https://github.com/epigen/CellWhisperer) |
 | [VINTER: A Generative Vision–Language Model for Annotating and Interrogating Spatial Tissues](https://doi.org/10.64898/2026.10.01.752251) | Spatial transcriptomics / Histology–Gene Expression | bioRxiv | Oct 2026 | - |
+| [VGL-stGen: Learning a Shared Multimodal Model for Lung Histology and Spatial Transcriptomics](https://arxiv.org/abs/2610.28266) | Spatial transcriptomics / Histology–Gene Expression | arXiv | Oct 20, 2026 | - |
 
 ---
 
@@ -521,6 +522,10 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Teaching Vision-Language Models to Use the Scale They Are Given: Label-Free Equivariance Training for Metric Physical Reasoning](https://arxiv.org/abs/2609.00658) | arXiv | Sep 1, 2026 | - |
 | [BioEVAL: A Global, Multi-Institutional Benchmark of Large Language and Multimodal Models for Bioengineering](https://arxiv.org/abs/2609.30489) | arXiv | Sep 24, 2026 | - |
 | [Improving VLMs on Scientific Chart Analysis via Autonomous Evolution](https://arxiv.org/abs/2610.35077) | arXiv | Oct 26, 2026 | - |
+| [PhysElite: How Far Are LLMs from Solving Olympiad-Level Physics Problems?](https://arxiv.org/abs/2608.25097) | arXiv | Aug 25, 2026 | - |
+| [PhysAlign: A Benchmark for Evidence-Grounded Role Alignment in Multimodal Physics Reasoning](https://arxiv.org/abs/2609.33319) | arXiv | Sep 27, 2026 | - |
+| [ChartDensity-Bench: Benchmarking MLLMs for Numerical Data Reconstruction under Visual Density](https://arxiv.org/abs/2609.38781) | arXiv | Sep 30, 2026 | - |
+| [NereidVLA: Learning to Understand and Navigate the Underwater World](https://arxiv.org/abs/2611.24864) | arXiv | Nov 18, 2026 | - |
 
 ---
 
