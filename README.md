@@ -433,6 +433,7 @@ This repository accompanies our survey and provides a structured overview of MLL
 | [Multimodal Learning Enables Chat-based Exploration of Single-cell Data (CellWhisperer)](https://www.nature.com/articles/s41587-025-02857-9) | Single-cell / Cell–Text | Nature Biotechnology | Nov 11, 2025 | [code](https://github.com/epigen/CellWhisperer) |
 | [VINTER: A Generative Vision–Language Model for Annotating and Interrogating Spatial Tissues](https://doi.org/10.64898/2026.10.01.752251) | Spatial transcriptomics / Histology–Gene Expression | bioRxiv | Oct 2026 | - |
 | [VGL-stGen: Learning a Shared Multimodal Model for Lung Histology and Spatial Transcriptomics](https://arxiv.org/abs/2610.28266) | Spatial transcriptomics / Histology–Gene Expression | arXiv | Oct 20, 2026 | - |
+| [Language as the Interface: Foundation-Model Contrastive Learning Links Transcriptomes and Electrophysiology](https://arxiv.org/abs/2609.37024) | Transcriptomics / Electrophysiology | arXiv | Sep 29, 2026 | - |
 
 ---
 
@@ -526,6 +527,10 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [PhysAlign: A Benchmark for Evidence-Grounded Role Alignment in Multimodal Physics Reasoning](https://arxiv.org/abs/2609.33319) | arXiv | Sep 27, 2026 | - |
 | [ChartDensity-Bench: Benchmarking MLLMs for Numerical Data Reconstruction under Visual Density](https://arxiv.org/abs/2609.38781) | arXiv | Sep 30, 2026 | - |
 | [NereidVLA: Learning to Understand and Navigate the Underwater World](https://arxiv.org/abs/2611.24864) | arXiv | Nov 18, 2026 | - |
+| [Edit2TikZ: A Comprehensive and Challenging Benchmark for Scientific Figure Editing with TikZ](https://arxiv.org/abs/2608.13441) | arXiv | Aug 13, 2026 | - |
+| [SciDocBench: A Workflow-Centered Benchmark and Data Pipeline for Scientific Document Understanding](https://arxiv.org/abs/2609.05141) | arXiv | Sep 4, 2026 | - |
+| [DR Pixel: Page-Native Deep Research with Vision-Language Models](https://arxiv.org/abs/2611.03097) | arXiv | Nov 2, 2026 | - |
+| [Small First, Large on Demand: Real-Time Formula Recognition with a Multimodal LLM Cascade](https://arxiv.org/abs/2612.32425) | arXiv | Dec 14, 2026 | - |
 
 ---
 
