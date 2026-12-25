@@ -470,6 +470,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [How Finely Can Vision-Language Models See Biology? Bio-VQA: A Benchmark for Taxonomic, Morphological, Spatial and Individual Reasoning](https://arxiv.org/abs/2611.05559) | arXiv | Nov 3, 2026 | - |
 | [RICapBench: A Fine-Grained Visual Understanding Benchmark Dataset for Vision-Language Models in Remote Sensing](https://arxiv.org/abs/2611.16413) | arXiv | Nov 12, 2026 | - |
 | [Towards True Multispectral Vision-Language Models for Earth Observation](https://arxiv.org/abs/2611.40970) | arXiv | Nov 30, 2026 | - |
+| [BIABench: Evaluating AI Agents on Real-World Bioimage Analysis Tasks](https://arxiv.org/abs/2609.34274) | arXiv | Sep 28, 2026 | - |
+| [CellTrack-Bench: Microscopic Cell Tracking Benchmark for Vision-Language Models](https://arxiv.org/abs/2610.31566) | arXiv | Oct 22, 2026 | - |
+| [PathJev: Decision-Native Vision-Language Modelling for Histopathology](https://arxiv.org/abs/2610.32478) | arXiv | Oct 23, 2026 | - |
+| [BEAKER: An Expert-Curated Benchmark for Embodied Brains in Self-Driving Chemical Laboratories](https://arxiv.org/abs/2611.06911) | arXiv | Nov 4, 2026 | - |
+| [Leveraging Ecological Context in Biological Foundation Models at Scale](https://arxiv.org/abs/2612.03568) | arXiv | Dec 2, 2026 | - |
 
 ---
 
