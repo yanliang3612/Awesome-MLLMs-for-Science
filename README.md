@@ -55,6 +55,7 @@ Last updated: 2026-12-24
 
 ## News & Updates
 
+- **2026-12-24:** Added 50 scientific MLLM and VLM papers from the July 24–December 24 preprint search, covering models, benchmarks, and research workflows.
 - **2026-12-24:** Added five more preprints on multimodal scientific reasoning, laboratory agents, and scientific figures.
 - **2026-12-24:** Added nine papers on scientific MLLMs, applications, and benchmarks from the July 24–December 24 preprint scan.
 - **2026-08-24:** Added five recent MLLM/VLM and scientific-agent papers from the August 18–24 weekly scan.
@@ -495,6 +496,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Generalist VLMs Are (Almost) Natural Earth Observers](https://arxiv.org/abs/2612.06651) | arXiv | Dec 4, 2026 | - |
 | [OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks](https://arxiv.org/abs/2612.16976) | arXiv | Dec 10, 2026 | - |
 | [Agentic Visual Retrieval-Augmented Generation for Evidence-Grounded Land-Use Characterization](https://arxiv.org/abs/2612.24630) | arXiv | Dec 15, 2026 | - |
+| [A Pathway to General-Purpose Scientific AI: Multimodal Comprehension of Scientific Images](https://arxiv.org/abs/2608.14075) | arXiv | Aug 14, 2026 | - |
+| [DamageScope: Vision-Language Retrieval at Scale for Disaster Damage Assessment from Satellite Imagery](https://arxiv.org/abs/2608.21529) | arXiv | Aug 21, 2026 | - |
+| [From Pixels to Hierarchical Sequences: Quadtree Mask Encoding for Vision-Language Binary Change Detection](https://arxiv.org/abs/2609.09876) | arXiv | Sep 9, 2026 | - |
+| [CaseScope: A Multi-Field Benchmark for Case-Level Pathology Diagnosis with Multimodal LLMs](https://arxiv.org/abs/2611.15325) | arXiv | Nov 11, 2026 | - |
+| [SciFig2Data: A Workflow for Recovering Structured Data from Scientific Figures](https://arxiv.org/abs/2611.31787) | arXiv | Nov 24, 2026 | - |
 
 ---
 
