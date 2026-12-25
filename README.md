@@ -475,6 +475,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [PathJev: Decision-Native Vision-Language Modelling for Histopathology](https://arxiv.org/abs/2610.32478) | arXiv | Oct 23, 2026 | - |
 | [BEAKER: An Expert-Curated Benchmark for Embodied Brains in Self-Driving Chemical Laboratories](https://arxiv.org/abs/2611.06911) | arXiv | Nov 4, 2026 | - |
 | [Leveraging Ecological Context in Biological Foundation Models at Scale](https://arxiv.org/abs/2612.03568) | arXiv | Dec 2, 2026 | - |
+| [New Evidence, Same Choice: Testing Physical Experiment Selection in Vision Language Models](https://arxiv.org/abs/2609.11022) | arXiv | Sep 10, 2026 | - |
+| [ReFigBench: Benchmarking Scientific Figure Reconstruction as Editable PowerPoint Artifacts](https://arxiv.org/abs/2609.18844) | arXiv | Sep 16, 2026 | - |
+| [A Vision-Language Model as a Teacher for Bird Vocalization Detection](https://doi.org/10.64898/2026.09.23.753955) | bioRxiv | Sep 25, 2026 | - |
+| [EarthAlign: Learning Language-Aligned Representations of Earth System Data](https://arxiv.org/abs/2610.14624) | arXiv | Oct 10, 2026 | - |
+| [MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement](https://arxiv.org/abs/2612.32751) | arXiv | Dec 20, 2026 | - |
 
 ---
 
