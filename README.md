@@ -55,6 +55,7 @@ Last updated: 2026-12-24
 
 ## News & Updates
 
+- **2026-12-24:** Added five more preprints on multimodal scientific reasoning, laboratory agents, and scientific figures.
 - **2026-12-24:** Added nine papers on scientific MLLMs, applications, and benchmarks from the July 24–December 24 preprint scan.
 - **2026-08-24:** Added five recent MLLM/VLM and scientific-agent papers from the August 18–24 weekly scan.
 - **2026-08-03:** Added four recent MLLM-for-science papers from the July 28–August 3 weekly scan.
@@ -443,6 +444,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents](https://arxiv.org/abs/2609.11243) | arXiv | Sep 10, 2026 | - |
 | [SciFigBench: A Benchmark for Scientific Method Figure Understanding](https://arxiv.org/abs/2610.27087) | arXiv | Oct 19, 2026 | - |
 | [RoSci: Exploring Robustness in Science VLMs](https://arxiv.org/abs/2611.27750) | arXiv | Nov 20, 2026 | - |
+| [Diagram-MMU: A Multi-Modal Benchmark for Scientific Diagrams](https://arxiv.org/abs/2608.12262) | arXiv | Aug 12, 2026 | - |
+| [LifeSciBench: Evaluating Language Models on Realistic, Expert-Level Tasks in the Life Sciences](https://doi.org/10.64898/2026.08.13.744657) | bioRxiv | Aug 2026 | - |
+| [EdiTikZ: Scientific Figure Editing from Revision Trajectories](https://arxiv.org/abs/2609.01409) | arXiv | Sep 1, 2026 | - |
+| [Vision-Language Agents for Active Perception in Optics Laboratories](https://arxiv.org/abs/2609.32918) | arXiv | Sep 26, 2026 | - |
+| [Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?](https://arxiv.org/abs/2612.11521) | arXiv | Dec 7, 2026 | [project](https://cosmos-sci.github.io/) |
 
 ---
 
