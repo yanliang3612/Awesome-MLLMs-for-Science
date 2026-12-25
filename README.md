@@ -506,6 +506,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [OmniPhys: A Unified Multimodal Benchmark for Physics Understanding and Generation from Chinese Educational Corpora](https://arxiv.org/abs/2608.25398) | arXiv | Aug 26, 2026 | - |
 | [PhysFieldBench: Can Multimodal Models Understand Physical Fields?](https://arxiv.org/abs/2609.34072) | arXiv | Sep 28, 2026 | - |
 | [InSitu-Bench: Benchmarking MLLMs for In-Situ Scientific Process Understanding](https://arxiv.org/abs/2612.08676) | arXiv | Dec 5, 2026 | - |
+| [SciQNet: Two-Stage Multimodal Adaptation for Scientific Image Quality Assessment](https://arxiv.org/abs/2608.05691) | arXiv | Aug 6, 2026 | - |
+| [OmniClimate-TC: Physics-Aware Visual Abstractions for Multimedia Reasoning over Tropical Cyclones](https://arxiv.org/abs/2608.29661) | arXiv | Aug 30, 2026 | - |
+| [CamAgent: An LLM-Agent Framework for Multi-Species Camera-Trap Workflows](https://arxiv.org/abs/2609.39112) | arXiv | Sep 30, 2026 | - |
+| [Integrating Simulation and Chain-of-Thought Reasoning in Multimodal-Language Models for Physical Reasoning](https://arxiv.org/abs/2610.19441) | arXiv | Oct 14, 2026 | - |
+| [Agentic Proofreading for Live-Cell Microscopy Tracking](https://arxiv.org/abs/2612.30657) | arXiv | Dec 18, 2026 | - |
 
 ---
 
