@@ -480,6 +480,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [A Vision-Language Model as a Teacher for Bird Vocalization Detection](https://doi.org/10.64898/2026.09.23.753955) | bioRxiv | Sep 25, 2026 | - |
 | [EarthAlign: Learning Language-Aligned Representations of Earth System Data](https://arxiv.org/abs/2610.14624) | arXiv | Oct 10, 2026 | - |
 | [MeasureTwin: Diagnosing the Knowing-Doing Gap of Multimodal LLMs in Scientific Figure Measurement](https://arxiv.org/abs/2612.32751) | arXiv | Dec 20, 2026 | - |
+| [PathView-Bench: Can Multimodal Large Language Models Achieve Fine-grained Multiscale Understanding of Pathology Images?](https://arxiv.org/abs/2607.28318) | arXiv | Jul 30, 2026 | - |
+| [Can Edge-Deployable Vision-Language Models Identify Species?](https://arxiv.org/abs/2609.11916) | arXiv | Sep 10, 2026 | - |
+| [Decoding the Disaster: Multi-Task Geospatial Reasoning with Vision-Language Models and Crowdsourced Imagery for Disaster Mapping](https://arxiv.org/abs/2610.00302) | arXiv | Sep 28, 2026 | - |
+| [PathLang: A Language-Centered Benchmark for Vision-Language Models in Computational Pathology](https://arxiv.org/abs/2610.11329) | arXiv | Oct 8, 2026 | - |
+| [Benchmark Accuracy Conceals Visual and Textual Vulnerabilities in Vision-Language Models for Pathology](https://arxiv.org/abs/2612.36374) | arXiv | Dec 22, 2026 | - |
 
 ---
 
