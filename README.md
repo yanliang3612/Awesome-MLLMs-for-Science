@@ -541,6 +541,11 @@ This section collects domain-general scientific multimodal models, datasets, and
 | [Seeing Is Not Measuring: Tool-Augmented Metric Spatial Reasoning for Vision-Language Models](https://arxiv.org/abs/2609.29073) | arXiv | Sep 24, 2026 | - |
 | [RadMultiBench: A Reproducible Dual-Task Benchmark Exposing the Limits of Pre-Trained Vision-Language Models Across Thoracic and Breast Imaging](https://doi.org/10.64898/2026.11.04.764428) | bioRxiv | Nov 6, 2026 | - |
 | [ETV-bench: A Controlled Benchmark for Visual-Encoding Verification in Charts](https://arxiv.org/abs/2612.08144) | arXiv | Dec 1, 2026 | - |
+| [FFM-CP: Cross-Backbone Fusion of Vision-Language Foundation Models for Few-Shot Computational Pathology](https://arxiv.org/abs/2609.27710) | arXiv | Sep 23, 2026 | - |
+| [Beyond Sparse Captions: Aligning Slide-Level Text and Patch-Level Vision in Pathology](https://arxiv.org/abs/2610.17233) | arXiv | Oct 12, 2026 | - |
+| [Remote Sensing Vision-Language Models for Zero-Shot Multi-Retrieval](https://arxiv.org/abs/2611.41201) | arXiv | Nov 30, 2026 | - |
+| [LACONIC: Scaling Up Pathology Visual-Language Pretraining Data with Numerous Images and Limited Captions](https://arxiv.org/abs/2612.31818) | arXiv | Dec 19, 2026 | - |
+| [Can We Merge Multiple MLLMs for Comprehensive Earth Observation? A Benchmark of Model Merging in Remote Sensing](https://arxiv.org/abs/2612.36568) | arXiv | Dec 22, 2026 | - |
 
 ---
 
